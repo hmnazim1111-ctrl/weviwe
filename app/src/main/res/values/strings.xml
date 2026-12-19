@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WebView Helper</string>
+    <!-- আপনার নির্দিষ্ট ওয়েবসাইটের URL এখানে পরিবর্তন করুন (HTTPS হতে হবে) -->
+    <string name="default_start_url">https://example.com</string>
+    <string name="url_hint">HTTPS লিঙ্ক লিখুন...</string>
+    <string name="btn_go">যান</string>
+    <string name="btn_reload">রিলোড</string>
+    <string name="btn_copy_cookies">কুকি কপি</string>
+    <string name="btn_clear_cookies">ক্লিয়ার</string>
+    <string name="btn_google_sheets">গুগল শিট</string>
+    <string name="sheets_dialog_title">Google Sheets ইন্টিগ্রেশন</string>
+    <string name="sheets_url_hint">Google Sheet লিঙ্ক পেস্ট করুন</string>
+    <string name="sheets_range_hint">রেঞ্জ (যেমন: Sheet1!A1:C5)</string>
+    <string name="sheets_value_hint">এডিট করতে নতুন মান লিখুন</string>
+    <string name="sheets_mode_view">ভিউ (Read-only)</string>
+    <string name="sheets_mode_edit">এডিট (Read &amp; Write)</string>
+    <string name="sheets_btn_authorize">Google সাইন-ইন ও অনুমতি</string>
+    <string name="sheets_btn_read">শিট পড়ুন</string>
+    <string name="sheets_btn_write">সেল আপডেট করুন</string>
+</resources>
